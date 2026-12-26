@@ -10,6 +10,7 @@ npm run build    # production files in build/
 
 - **Text and links:** edit `src/content.js`. Other text is in `src/App.jsx`.
 - **Résumé:** replace `public/Aditya-Kudale-Resume.pdf`, keeping the file name.
-- **Colours and layout:** edit `src/styles.css`. Light and dark follow the visitor's system setting.
+- **Colours and layout:** edit `src/styles.css`.
 
 The build uses relative paths, so the contents of `build/` can go on any static host.
+- **Opening ocean scene:** `src/Ocean.jsx`, a WebGL shader.

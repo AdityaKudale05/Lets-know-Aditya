@@ -141,7 +141,7 @@ function About() {
       <div className="wrap">
         <h2>Hello, I’m Aditya.</h2>
         <div className="photo">
-          <img src="./img/aditya.jpg" alt="Aditya in a red checked shirt and glasses, leaning on a rooftop railing and looking out over the city" width="1600" height="1562" />
+          <img src="./img/aditya-illustration.jpg" alt="Illustration of Aditya in a red checked shirt and glasses, leaning back on a railing" width="1600" height="1562" />
         </div>
         <p className="statement rise">
           I care about the whole build: <span>the AI that powers it, the Python behind it, the server it runs on and the screen people touch.</span> I back every change with automated tests.

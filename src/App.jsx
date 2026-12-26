@@ -39,7 +39,7 @@ function Hero() {
         <Ocean progress={progress} />
         <div className="first">
           <h1>Aditya Kudale</h1>
-          <p>Full stack. Generative AI. Secure by design.</p>
+          <p>Python. Agentic AI. Secure by design.</p>
           <div className="actions">
             <a className="button" href={links.resume} download>Download résumé</a>
             <a className="more" href="#skills">See my skills</a>
@@ -55,10 +55,10 @@ function Hero() {
 }
 
 const faces = [
-  <g key="f"><rect x="24" y="24" width="252" height="34" rx="9" /><circle cx="42" cy="41" r="5" /><circle cx="59" cy="41" r="5" /><rect x="24" y="72" width="74" height="204" rx="9" /><rect x="112" y="72" width="164" height="96" rx="9" /><rect x="112" y="182" width="75" height="94" rx="9" /><rect x="201" y="182" width="75" height="94" rx="9" /></g>,
   <g key="a"><path d="M55 80 150 50 245 80M55 80 150 150 245 80M55 220 150 150 245 220M55 220 150 250 245 220M55 80V220M245 80V220M150 50V250" /><circle className="on" cx="150" cy="150" r="28" /><circle cx="55" cy="80" r="14" /><circle cx="245" cy="80" r="14" /><circle cx="55" cy="220" r="14" /><circle cx="245" cy="220" r="14" /><circle cx="150" cy="50" r="14" /><circle cx="150" cy="250" r="14" /></g>,
   <g key="b">{[0, 1, 2, 3, 4].map((y) => [0, 1, 2].map((x) => <rect key={`${x}${y}`} className={(x + y * 2) % 5 === 1 ? "on" : ""} x={24 + x * 87} y={24 + y * 52} width="78" height="43" rx="8" />))}</g>,
   <g key="d">{[0, 1, 2, 3].map((y) => <g key={y}><rect x="24" y={24 + y * 65} width="252" height="55" rx="10" /><circle className="on" cx="50" cy={51.5 + y * 65} r="7" /><path d={`M80 ${51.5 + y * 65}H200M220 ${51.5 + y * 65}H252`} /></g>)}</g>,
+  <g key="f"><rect x="24" y="24" width="252" height="34" rx="9" /><circle cx="42" cy="41" r="5" /><circle cx="59" cy="41" r="5" /><rect x="24" y="72" width="74" height="204" rx="9" /><rect x="112" y="72" width="164" height="96" rx="9" /><rect x="112" y="182" width="75" height="94" rx="9" /><rect x="201" y="182" width="75" height="94" rx="9" /></g>,
 ];
 
 function Stack() {
@@ -118,15 +118,16 @@ function Bento() {
             <h3>Six languages</h3>
             <ul>{languages.map((l) => <li key={l}>{l}</li>)}</ul>
           </article>
+          <article className="card dark tools rise">
+            <h3>Agentic AI</h3>
+            <p>LangGraph</p>
+            <p>Claude Code</p>
+            <p>GitHub Copilot</p>
+          </article>
           <article className="card tests rise">
             <h3>Tested, then tested again</h3>
             <div className="dots" aria-hidden="true">{Array.from({ length: 60 }, (_, i) => <i key={i} style={{ "--d": `${((i % 12) + Math.floor(i / 12)) * 0.12}s` }} />)}</div>
             <p>{testing}</p>
-          </article>
-          <article className="card dark tools rise">
-            <h3>AI in the workflow</h3>
-            <p>Claude Code</p>
-            <p>GitHub Copilot</p>
           </article>
         </div>
       </div>
@@ -143,12 +144,12 @@ function About() {
           <img src="./img/aditya-Herosection.jpg" alt="Aditya leaning on a stone fort wall at sunset, with a white lighthouse behind" width="960" height="960" />
         </div>
         <p className="statement rise">
-          I care about the whole build: <span>the screen people touch, the API behind it, the model that powers it and the server it runs on.</span> I back every change with automated tests.
+          I care about the whole build: <span>the AI that powers it, the Python behind it, the server it runs on and the screen people touch.</span> I back every change with automated tests.
         </p>
         <dl className="path">
           <div className="rise">
             <dt>2025 to now</dt>
-            <dd><h3>Digital Specialist Engineer</h3><p>Infosys, Bengaluru, since July 2025. Full-stack and generative AI development in Python, TypeScript and Java.</p></dd>
+            <dd><h3>Digital Specialist Engineer</h3><p>Infosys, Bengaluru, since July 2025. Python and agentic AI development, across the full stack.</p></dd>
           </div>
           <div className="rise">
             <dt>2021 to 2025</dt>

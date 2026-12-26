@@ -9,17 +9,17 @@ export const links = {
 
 // Top to bottom, the layers of the 3D stack.
 export const layers = [
+  { name: "Agentic AI", skills: "LangGraph, Azure OpenAI, LiteLLM, structured JSON output, Claude Code, GitHub Copilot" },
+  { name: "Python and backend", skills: "Python, FastAPI, SQLAlchemy, REST APIs, microservices, JWT, PostgreSQL, SQLite, Spring Boot" },
+  { name: "DevOps and testing", skills: "Docker, Jenkins CI/CD, SonarQube, Git, GitHub, IIS, Python unittest, JUnit" },
   { name: "Frontend", skills: "React 19, Vite, Tailwind CSS, shadcn/ui, React Flow, TanStack Query" },
-  { name: "Generative AI", skills: "Azure OpenAI, LangGraph, LiteLLM, structured JSON output, Claude Code, GitHub Copilot" },
-  { name: "Backend and databases", skills: "FastAPI, Spring Boot, REST APIs, microservices, SQLAlchemy, JWT, PostgreSQL, SQLite" },
-  { name: "DevOps and testing", skills: "Docker, Jenkins CI/CD, SonarQube, Git, GitHub, IIS, JUnit, Python unittest" },
 ];
 
 export const security = [
   "Threat modelling (STRIDE)", "OWASP ASVS", "MITRE ATT&CK and ATLAS", "NIST SP 800-53", "RBAC",
 ];
-export const languages = ["Python", "TypeScript", "JavaScript", "Java", "SQL", "PowerShell"];
-export const testing = "JUnit, Python unittest and SonarQube, with Jenkins CI/CD";
+export const languages = ["Python", "SQL", "TypeScript", "JavaScript", "PowerShell", "Java"];
+export const testing = "Python unittest, JUnit and SonarQube, with Jenkins CI/CD";
 
 export const certifications = [
   ["Claude Certified Developer", "Professional", "Anthropic"],

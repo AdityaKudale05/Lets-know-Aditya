@@ -77,6 +77,7 @@ h1 { font-size: clamp(3.25rem, min(11.5vw, 17vh), 9.5rem); }
 .shield ul { margin-top: 1.25rem; font-size: 1.1875rem; }
 .shield li { padding-block: 0.5rem; border-top: 1px solid rgb(255 255 255 / 0.16); }
 .langs ul { margin-top: 1.5rem; font-size: clamp(2.5rem, 1.6rem + 3vw, 4rem); font-weight: 700; line-height: 1.08; letter-spacing: -0.05em; }
+.langs li:first-child { margin-bottom: 0.08em; font-size: 1.9em; line-height: 1; }
 .langs ul { background: linear-gradient(120deg, #0066e0, #8a2be2 50%, #e0245e); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .dots { display: grid; grid-template-columns: repeat(12, 1fr); gap: 0.5rem; margin-block: 1.75rem; }
 .dots i { aspect-ratio: 1; border-radius: 50%; background: #1fa851; animation: pulse 3.6s ease-in-out var(--d) infinite; }

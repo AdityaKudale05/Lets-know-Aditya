@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import Ocean from "./Ocean.jsx";
-import { badges, certifications, languages, layers, links, security, testing } from "./content.js";
+import { certifications, languages, layers, links, security, testing } from "./content.js";
 
 const outside = { target: "_blank", rel: "noreferrer" };
 
@@ -126,7 +126,7 @@ function Bento() {
           <article className="card dark tools rise">
             <h3>AI in the workflow</h3>
             <p>Claude Code</p>
-            <p>GitHub Copilot <small>agent mode</small></p>
+            <p>GitHub Copilot</p>
           </article>
         </div>
       </div>
@@ -148,7 +148,7 @@ function About() {
         <dl className="path">
           <div className="rise">
             <dt>2025 to now</dt>
-            <dd><h3>Digital Specialist Engineer</h3><p>Infosys, Bengaluru, since July 2025. Full-stack development, generative AI and application security.</p></dd>
+            <dd><h3>Digital Specialist Engineer</h3><p>Infosys, Bengaluru, since July 2025. Full-stack and generative AI development in Python, TypeScript and Java.</p></dd>
           </div>
           <div className="rise">
             <dt>2021 to 2025</dt>
@@ -167,14 +167,13 @@ function Proof() {
         <h2>Certified. And curious.</h2>
         <ul className="certs">
           {certifications.map(([name, level, from], i) => (
-            <li key={name} className="card dark rise">
+            <li key={level} className="card dark rise">
               <div className={`medal m${i}`} aria-hidden="true"><svg viewBox="0 0 48 48"><path d="m14 25 7 7 14-16" /></svg></div>
-              <h3>{name}</h3>
-              <p>{level}<br />{from}</p>
+              <h3>{name}<br />{level}</h3>
+              <p>{from}</p>
             </li>
           ))}
         </ul>
-        <p className="badges">Google Cloud skill badges, June to September 2026: {badges.join(", ")}.</p>
         <div className="count">
           <p className="big">150+</p>
           <p className="lead">data structures and algorithms problems solved on LeetCode, GeeksforGeeks and Coding Ninjas.</p>
@@ -236,7 +235,7 @@ export default function App() {
         <Proof />
         <Contact />
       </main>
-      <footer><p>Let’s know Aditya. Bengaluru, India.</p></footer>
+      <footer><p>Let’s know Aditya. Hubli, Karnataka. Ready to relocate.</p></footer>
     </>
   );
 }

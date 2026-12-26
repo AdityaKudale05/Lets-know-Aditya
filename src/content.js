@@ -9,22 +9,19 @@ export const links = {
 
 // Top to bottom, the layers of the 3D stack.
 export const layers = [
-  { name: "Frontend", skills: "React 19, Vite, Tailwind CSS, shadcn/ui (Radix UI), React Flow, TanStack Query, Zod" },
-  { name: "Generative AI", skills: "Azure OpenAI, LiteLLM, LangGraph, structured JSON-schema output, LLM rate-limit handling, human-in-the-loop AI review" },
-  { name: "Backend and data", skills: "FastAPI, Spring Boot, SQLAlchemy 2, Alembic, Pydantic, REST APIs, JWT authentication, PostgreSQL 17, SQLite" },
-  { name: "Deployment and DevOps", skills: "Docker, Jenkins CI/CD, IIS (URL Rewrite, ARR, HttpPlatformHandler), Windows VMs, offline packaging, Git, GitHub" },
+  { name: "Frontend", skills: "React 19, Vite, Tailwind CSS, shadcn/ui, React Flow, TanStack Query" },
+  { name: "Generative AI", skills: "Azure OpenAI, LangGraph, LiteLLM, structured JSON output, Claude Code, GitHub Copilot" },
+  { name: "Backend and databases", skills: "FastAPI, Spring Boot, REST APIs, microservices, SQLAlchemy, JWT, PostgreSQL, SQLite" },
+  { name: "DevOps and testing", skills: "Docker, Jenkins CI/CD, SonarQube, Git, GitHub, IIS, JUnit, Python unittest" },
 ];
 
 export const security = [
-  "Threat modelling: STRIDE, DREAD, PASTA", "MITRE ATT&CK and ATLAS", "OWASP ASVS",
-  "OWASP Top 10 for LLM and agentic AI", "NIST SP 800-53", "NIST AI RMF", "CIS Benchmarks", "RBAC",
+  "Threat modelling (STRIDE)", "OWASP ASVS", "MITRE ATT&CK and ATLAS", "NIST SP 800-53", "RBAC",
 ];
 export const languages = ["Python", "TypeScript", "JavaScript", "Java", "SQL", "PowerShell"];
-export const testing = "node:test with esbuild, Python unittest, FastAPI TestClient, JUnit, headless browser testing, parity and fuzz testing";
+export const testing = "JUnit, Python unittest and SonarQube, with Jenkins CI/CD";
 
 export const certifications = [
-  ["Gemini Enterprise Agent Development", "Certified Partner Specialist", "Google Cloud, June 2026"],
-  ["Cyber Security Fundamentals", "Infosys Certified Associate", "Infosys, October 2026"],
-  ["Identity Access Management Fundamentals", "Infosys Certified Associate", "Infosys, October 2026"],
+  ["Claude Certified Developer", "Professional", "Anthropic"],
+  ["Claude Certified Developer", "Foundations", "Anthropic"],
 ];
-export const badges = ["Build with Gemini", "Deploy an Agent with Agent Development Kit (ADK)", "Evaluate and Improve ADK Agents"];
